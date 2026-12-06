@@ -388,6 +388,8 @@ input,select,textarea{border-radius:8px}
 .person h3 a.plink:focus-visible{outline:none}
 .person h3 a.plink:focus-visible::after{outline:2px solid var(--red);outline-offset:8px}
 .pphoto{transition:box-shadow .25s}
+.person::after{content:"\2197";position:absolute;top:1.4rem;right:0;width:2.1rem;height:2.1rem;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:50%;font-size:1rem;line-height:1;color:var(--mute);pointer-events:none;transition:color .25s,border-color .25s,transform .25s}
+.person:hover::after,.person:focus-within::after{color:var(--red);border-color:var(--red);transform:translate(2px,-2px)}
 </style>
 </head>
 <body>
